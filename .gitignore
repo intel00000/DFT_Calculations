@@ -1,0 +1,41 @@
+# Ignore all files in specific directories
+Source Code/
+build/
+dist/
+logs/
+
+# Ignore Python virtual environments
+.venv/
+venv/
+env/
+Lib/
+Scripts/
+temp/
+
+# Ignore specific tools and applications
+GaussView/
+
+# Exclude files by extension
+*.chk
+*.cdxml
+*.com
+*.html
+*.lck
+*.log
+*.mae
+*.maegz
+*.micropico
+*.pkl
+*.pyo
+*.pyc
+*.png
+*.sdf
+*.spec
+*.xlsx
+pyvenv.cfg
+.DS_Store
+*.dat
+
+# Ignore temporary and system files
+~*
+#*
